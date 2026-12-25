@@ -1,150 +1,135 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ruchika Singh - Developer Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;700&display=swap" rel="stylesheet">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            background-color: rgb(0, 0, 33);
-            color: white;
-            font-family: "Poppins", sans-serif;
-        }
-
-        nav {
-            display: flex;
-            justify-content: space-around;
-            align-items: center;
-            height: 90px;
-            background-color: rgb(4, 4, 57);
-        }
-
-        nav ul {
-            display: flex;
-            justify-content: center;
-        }
-
-        nav ul li {
-            list-style: none;
-            margin: 0 23px;
-        }
-
-        nav ul li a {
-            text-decoration: none;
-            color: white;
-        }
-
-        nav ul li a:hover {
-            color: rgb(165, 165, 224);
-        }
-        main hr{
-            border: 0;
-            background-color: #9c97f1;
-            height: 1.2px;
-            margin: 30px 70px ;
-        }
-
-        .left {
-            font-size: 2rem;
-        }
-
-        .firstSection {
-            display: flex;
-            justify-content: space-around;
-            align-items: center;
-            margin: 80px 0;
-        }
-
-        .firstSection>div {
-            width: 30%;
-        }
-
-        .leftSection {
-            font-size: 2.5rem;
-        }
-
-        .rightSection {
-            width: 80%;
-            margin: 30px 0;
-        }
-
-        .rightSection img {
-            width: 85%;
-        }
-        
-        /* Utility Class */
-        .purple {
-            color: rgb(143, 64, 217);
-        }
-        #element{
-            color: rgb(143, 64, 217);
-        }
-        .textgrey{
-            color: grey;
-        }
-
-
-    /* Second Section (Work experience and so on)   */
-        .secondSection{
-            max-width: 80vw;
-            margin: auto;
-        }
-        .secondSection h1{
-            font-size:25px ;
-        }
-    </style>
-</head>
-
-<body>
-    <header>
-        <nav>
-            <div class="left">Ruchika's Portfolio</div>
-            <div class="right">
-                <ul>
-                    <li><a href="/">Home</a></li>
-                    <li><a href="/">About</a></li>
-                    <li><a href="/">Services</a></li>
-                    <li><a href="/">Projects</a></li>
-                    <li><a href="/">Contact Me</a></li>
-                </ul>
-        </nav>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f1ea" />
+    <meta name="description" content="Ruchika Singh — Java developer, creative problem solver, and builder of thoughtful digital products." />
+    <title>Ruchika Singh — Creative Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-grain" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Ruchika Singh, home">
+        <span class="brand-mark">rs<span>.</span></span>
+        <span class="brand-name">Ruchika Singh <small>Personal portfolio</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#work">Selected work <span>01</span></a>
+        <a href="#about">About <span>02</span></a>
+        <a href="#contact" class="nav-contact">Let’s talk <span aria-hidden="true">↗</span></a>
+      </nav>
     </header>
 
-    <main>
-        <section class="firstSection">
-            <div class="leftSection">
-                Hi! My name is <span class="purple">Ruchika</span>
-                <div>and I'm a passionate</div>
-                <span id="element"></span>
+    <main id="top">
+      <section class="hero section-wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="live-dot"></span> JAVA DEVELOPER <i></i> CREATIVE THINKER</p>
+          <h1 id="hero-title">Logic,<br />with a little<br /><em>more feeling.</em></h1>
+          <p class="hero-intro">I’m Ruchika Singh. I like the hard parts: untangling a problem, finding its shape, then making the solution feel simple.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#work">Explore the work <span aria-hidden="true">↘</span></a>
+            <span class="hero-aside">A curious mind<br />with builder energy.</span>
+          </div>
+          <div class="hero-index"><span>01 / INTRODUCTION</span><span>SCROLL TO EXPLORE ↓</span></div>
+        </div>
 
-            </div>
-            <div class="rightSection">
-                <img src="banner-image.png">
-            </div>
-        </section>
-    <hr>
-        <section class="secondSection">
-            <span class="textgrey">Work I have done so far</span>
-            <h1>Work Experience</h1>
-        </section>
+        <div class="hero-art" aria-label="Abstract collage of layered ideas and creative code" role="img">
+          <span class="art-coordinate coord-top">28° 37' N<br />77° 13' E</span>
+          <span class="art-coordinate coord-bottom">FIG. 01<br />FORM / FUNCTION</span>
+          <div class="art-circle circle-back"></div>
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="art-slab slab-back"><span>IDEA<br />IN MOTION</span></div>
+          <div class="art-slab slab-front">
+            <div class="slab-top"><span>FIELD NOTES</span><span>RS — 001</span></div>
+            <div class="slab-symbol"><b>r</b><span class="symbol-star">✳</span></div>
+            <div class="slab-bottom"><span>THINK DEEPLY<br />BUILD CLEARLY</span><span>↗</span></div>
+          </div>
+          <div class="art-sticker sticker-yellow">make it<br /><em>matter.</em></div>
+          <div class="art-sticker sticker-blue">curiosity<br />→ code</div>
+          <div class="art-ring"></div>
+          <div class="art-spark spark-a">✳</div>
+          <div class="art-spark spark-b">✳</div>
+          <div class="art-caption"><span>AN OPEN<br />CANVAS</span><span>2026</span></div>
+        </div>
+      </section>
+
+      <div class="ticker" aria-label="Java, problem solving, creative technology">
+        <div class="ticker-track" aria-hidden="true">
+          <span>JAVA</span><b>✳</b><span>PROBLEM SOLVING</span><b>✳</b><span>CREATIVE TECHNOLOGY</span><b>✳</b><span>JAVA</span><b>✳</b><span>PROBLEM SOLVING</span><b>✳</b><span>CREATIVE TECHNOLOGY</span><b>✳</b>
+        </div>
+      </div>
+
+      <section class="work-section section-wrap" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">01 — SELECTED WORK</p><h2 id="work-title">Ideas, <em>in practice.</em></h2></div>
+          <p class="section-note">Two projects exploring different sides of building: a people-first platform and a sharper developer workflow.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-clout">
+            <a class="project-visual clout-visual" href="https://github.com/ruchikaasingh/cloutclik" target="_blank" rel="noreferrer" aria-label="Open CloutClik on GitHub">
+              <div class="visual-label label-top"><span>PROJECT 01</span><span>PEOPLE × PLATFORM</span></div>
+              <div class="clout-orbit orbit-a"></div><div class="clout-orbit orbit-b"></div>
+              <div class="clout-word">clout<span>clik</span><sup>®</sup></div>
+              <div class="clout-card card-brand"><span class="mini-icon icon-b">B</span><span>BRAND<br /><small>find your voice</small></span></div>
+              <div class="clout-card card-creator"><span class="mini-icon icon-c">C</span><span>CREATOR<br /><small>make your mark</small></span></div>
+              <div class="clout-connector">↗</div>
+              <div class="visual-label label-bottom"><span>INFLUENCER MARKETING</span><span>VIEW PROJECT ↗</span></div>
+            </a>
+            <div class="project-meta"><div><p class="project-kicker">PLATFORM / 01</p><h3>CloutClik</h3></div><span class="project-arrow" aria-hidden="true">↗</span></div>
+            <p class="project-description">An influencer marketing platform built around the connection between brands and creators.</p>
+            <div class="project-tags"><span>Product</span><span>Creator economy</span><span>Platform</span></div>
+          </article>
+
+          <article class="project-card project-merge">
+            <a class="project-visual merge-visual" href="https://github.com/ruchikaasingh/pr-merge" target="_blank" rel="noreferrer" aria-label="Open PR Merge on GitHub">
+              <div class="visual-label label-top"><span>PROJECT 02</span><span>CODE × COLLABORATION</span></div>
+              <div class="merge-sun"></div><div class="merge-grid"></div>
+              <div class="merge-window">
+                <div class="window-bar"><span class="window-dot"></span><span class="window-dot"></span><span class="window-dot"></span><span class="window-title">pull-request / merge</span></div>
+                <div class="merge-lines"><span class="line-num">01</span><code>git <b>checkout</b> main</code><span class="line-num">02</span><code>git <b>merge</b> ideas</code><span class="line-num">03</span><code class="line-success">✓ ready to ship</code></div>
+                <div class="merge-stamp">MERGED<br /><span>WITH INTENT</span></div>
+              </div>
+              <div class="visual-label label-bottom"><span>DEVELOPER PROJECT</span><span>VIEW PROJECT ↗</span></div>
+            </a>
+            <div class="project-meta"><div><p class="project-kicker">DEVELOPER TOOL / 02</p><h3>PR Merge</h3></div><span class="project-arrow" aria-hidden="true">↗</span></div>
+            <p class="project-description">A project focused on the pull request merge workflow and making collaboration move forward.</p>
+            <div class="project-tags"><span>Developer tools</span><span>Workflow</span><span>Collaboration</span></div>
+          </article>
+        </div>
+        <a class="text-link all-work-link" href="https://github.com/ruchikaasingh?tab=repositories" target="_blank" rel="noreferrer">More on GitHub <span aria-hidden="true">↗</span></a>
+      </section>
+
+      <section class="proof-section" aria-labelledby="proof-title">
+        <div class="proof-inner section-wrap">
+          <div class="proof-intro"><p class="eyebrow">02 — THE RECEIPTS</p><h2 id="proof-title">Curiosity<br />has <em>numbers.</em></h2><p>Proof of practice, persistence, and a little competitive spirit.</p></div>
+          <div class="proof-grid">
+            <article class="proof-card proof-hackathon"><span class="proof-index">01 / RECOGNITION</span><strong class="proof-stat">2<sup>nd</sup></strong><h3>Runner-up</h3><p>Smart India Hackathon<br />Pre-Qualifiers · 2024</p><span class="proof-mark">↗</span></article>
+            <article class="proof-card proof-dsa"><span class="proof-index">02 / CONSISTENCY</span><strong class="proof-stat">600<span>+</span></strong><h3>Problems solved</h3><p>Across LeetCode, Codeforces<br />and GeeksforGeeks</p><span class="proof-mark">✳</span></article>
+            <article class="proof-card proof-rating"><span class="proof-index">03 / LEETCODE</span><strong class="proof-stat">1,612</strong><h3>Contest rating</h3><p>Current LeetCode<br />rating</p><span class="proof-mark">↗</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section section-wrap" id="about" aria-labelledby="about-title">
+        <div class="about-side"><p class="eyebrow">03 — A LITTLE ABOUT ME</p><div class="about-stamp"><span>STAY<br />CURIOUS</span><b>✳</b><small>RS / 2026</small></div></div>
+        <div class="about-copy"><h2 id="about-title">I’m here for the moment a messy problem starts to <em>make sense.</em></h2><p>My practice sits between structured problem solving and creative product thinking. Java is my home base; projects are where I get to turn an idea into something people can use.</p><div class="skill-list" aria-label="Areas of focus"><span>Java</span><span>Data structures & algorithms</span><span>Product thinking</span><span>Creative problem solving</span></div></div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-inner section-wrap"><p class="eyebrow">04 — YOUR TURN</p><h2 id="contact-title">Have a good<br /><em>problem?</em></h2><p class="contact-copy">I’m always up for interesting ideas, thoughtful collaboration, and the kind of challenge that makes you think twice.</p><a class="button button-light" href="https://github.com/ruchikaasingh" target="_blank" rel="noreferrer">Find me on GitHub <span aria-hidden="true">↗</span></a><div class="contact-orbit orbit-contact-one"></div><div class="contact-orbit orbit-contact-two"></div><span class="contact-star">✳</span><span class="contact-side-note">LET’S MAKE<br />SOMETHING<br />MATTER.</span></div>
+      </section>
     </main>
-    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
 
-    <script>
-    var typed = new Typed('#element', {
-      strings: ["Web Developer"],
-      typeSpeed: 60,
-    });
-  </script>
-</body>
-
+    <footer class="site-footer"><a class="footer-brand" href="#top">Ruchika Singh<span>®</span></a><p>Built with curiosity & a few too many tabs open.</p><div class="footer-links"><a href="#top">Back to top ↑</a><span>© 2026</span></div></footer>
+  </body>
 </html>
