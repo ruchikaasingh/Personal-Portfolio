@@ -1,5 +1,40 @@
 const menuButton = document.querySelector(".menu-toggle");
 const siteNav = document.querySelector(".site-nav");
+const themeButton = document.querySelector(".theme-toggle");
+const themeIcon = themeButton?.querySelector(".theme-toggle-icon");
+const themeLabel = themeButton?.querySelector(".theme-toggle-label");
+const themeColorMeta = document.querySelector('meta[name="theme-color"]');
+
+const applyTheme = (theme, persist = true) => {
+  const isDark = theme === "dark";
+  document.documentElement.dataset.theme = isDark ? "dark" : "light";
+  themeButton?.setAttribute("aria-pressed", String(isDark));
+  themeButton?.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+  if (themeIcon) themeIcon.textContent = isDark ? "☼" : "☾";
+  if (themeLabel) themeLabel.textContent = isDark ? "Light" : "Dark";
+  themeColorMeta?.setAttribute("content", isDark ? "#191a18" : "#f4f1ea");
+
+  if (persist) {
+    try {
+      window.localStorage.setItem("ruchika-portfolio-theme", isDark ? "dark" : "light");
+    } catch {
+      // The theme still works for this page view when storage is unavailable.
+    }
+  }
+};
+
+let savedTheme = "light";
+try {
+  savedTheme = window.localStorage.getItem("ruchika-portfolio-theme") === "dark" ? "dark" : "light";
+} catch {
+  savedTheme = "light";
+}
+applyTheme(savedTheme, false);
+
+themeButton?.addEventListener("click", () => {
+  const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  applyTheme(nextTheme);
+});
 
 menuButton?.addEventListener("click", () => {
   const isOpen = menuButton.getAttribute("aria-expanded") === "true";

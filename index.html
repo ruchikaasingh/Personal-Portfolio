@@ -19,14 +19,15 @@
         <span class="brand-mark">rs<span>.</span></span>
         <span class="brand-name">Ruchika Singh <small>Personal portfolio</small></span>
       </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
-        <span></span><span></span>
-      </button>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
         <a href="#work">Selected work <span>01</span></a>
         <a href="#about">About <span>02</span></a>
         <a href="#contact" class="nav-contact">Let’s talk <span aria-hidden="true">↗</span></a>
       </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Turn on dark mode"><span class="theme-toggle-icon" aria-hidden="true">☾</span><span class="theme-toggle-label">Dark</span></button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
     </header>
 
     <main id="top">
@@ -63,9 +64,9 @@
         </div>
       </section>
 
-      <div class="ticker" aria-label="Java, problem solving, creative technology">
+      <div class="ticker" aria-label="Development stack: Java, HTML, CSS, JavaScript, React, MySQL, basic Node.js, and data structures and algorithms">
         <div class="ticker-track" aria-hidden="true">
-          <span>JAVA</span><b>✳</b><span>PROBLEM SOLVING</span><b>✳</b><span>CREATIVE TECHNOLOGY</span><b>✳</b><span>JAVA</span><b>✳</b><span>PROBLEM SOLVING</span><b>✳</b><span>CREATIVE TECHNOLOGY</span><b>✳</b>
+          <span>JAVA</span><b>✳</b><span>HTML</span><b>✳</b><span>CSS</span><b>✳</b><span>JAVASCRIPT</span><b>✳</b><span>REACT</span><b>✳</b><span>MYSQL</span><b>✳</b><span>NODE.JS · BASIC</span><b>✳</b><span>DSA</span><b>✳</b><span>JAVA</span><b>✳</b><span>HTML</span><b>✳</b><span>CSS</span><b>✳</b><span>JAVASCRIPT</span><b>✳</b><span>REACT</span><b>✳</b><span>MYSQL</span><b>✳</b><span>NODE.JS · BASIC</span><b>✳</b><span>DSA</span><b>✳</b>
         </div>
       </div>
 
@@ -88,6 +89,23 @@
             <div class="project-meta"><div><p class="project-kicker">PLATFORM / 01</p><h3>CloutClik</h3></div><span class="project-arrow" aria-hidden="true">↗</span></div>
             <p class="project-description">An influencer marketing platform built around the connection between brands and creators.</p>
             <div class="project-tags"><span>Product</span><span>Creator economy</span><span>Platform</span></div>
+            <div class="clout-gallery" aria-label="Photo placeholders for CloutClik">
+              <figure class="photo-slot photo-slot-campaign">
+                <span class="photo-slot-index">01 / CAMPAIGN</span>
+                <span class="photo-slot-symbol" aria-hidden="true">▧</span>
+                <figcaption><b>Campaign image</b><small>Photo placeholder</small></figcaption>
+              </figure>
+              <figure class="photo-slot photo-slot-interface">
+                <span class="photo-slot-index">02 / PRODUCT</span>
+                <span class="screen-placeholder" aria-hidden="true"><i></i><i></i><i></i><b></b></span>
+                <figcaption><b>Product screenshot</b><small>Photo placeholder</small></figcaption>
+              </figure>
+              <figure class="photo-slot photo-slot-creator">
+                <span class="photo-slot-index">03 / PEOPLE</span>
+                <span class="photo-slot-symbol" aria-hidden="true">◉</span>
+                <figcaption><b>Brand / creator photo</b><small>Photo placeholder</small></figcaption>
+              </figure>
+            </div>
           </article>
 
           <article class="project-card project-merge">
